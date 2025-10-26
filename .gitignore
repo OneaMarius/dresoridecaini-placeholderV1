@@ -1,0 +1,36 @@
+# DEPENDENCIES
+/node_modules
+
+# BUILD OUTPUT (Rezultate Build)
+/dist
+/dist-ssr
+# Directorul de cache intern al Vite
+/.vite
+
+# LOGS & DEBUG FILES
+/logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ENVIRONMENT FILES (Variabile de Mediu / Secrete)
+# Acoperă .env.local, .env.development.local etc., care nu trebuie urcate în Git
+.env
+.env.*.local
+*.local
+
+# EDITOR & OS FILES
+.DS_Store
+/Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Visual Studio / Alte fișiere de proiect (Menținute din lista ta)
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
